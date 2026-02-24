@@ -1,0 +1,7 @@
+## Interface: 120001
+## Title: QueueAlert
+## Notes: Custom dungeon ready alert
+## Author: You
+## Version: 1.0
+
+QueueAlert.lua
