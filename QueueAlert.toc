@@ -1,7 +1,9 @@
-## Interface: 120001
+# Interface 120105 = Midnight 12.1.5 (current live), 120107 = 12.1.7 PTR.
+## Interface: 120105, 120107
 ## Title: QueueAlert
-## Notes: Custom dungeon ready alert
+## Notes: Plays a custom alert sound when a dungeon or LFG group is ready to be accepted.
 ## Author: You
-## Version: 1.0
+## Version: 1.1.0
+## IconTexture: Interface\\Icons\\INV_Misc_Bell_01
 
 QueueAlert.lua
